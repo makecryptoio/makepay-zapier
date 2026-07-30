@@ -11,7 +11,7 @@
     "validate": "npm test"
   },
   "dependencies": {
-    "zapier-platform-core": "^19.0.0"
+    "zapier-platform-core": "^19.1.0"
   },
   "devDependencies": {
     "jest": "^30.4.2",
